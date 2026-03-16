@@ -1,0 +1,52 @@
+# ── Python ───────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────
+.venv/
+venv/
+env/
+.env
+
+# ── Jupyter ───────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Data files (large binary token files) ─────────
+*.bin
+data/
+
+# ── Model checkpoints ─────────────────────────────
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# ── Experiment tracking & logs ────────────────────
+wandb/
+logs/
+
+# ── Profiling & misc output ───────────────────────
+*.out
+bpe_profile.json
+profile.out
+
+# ── OS / Editor ───────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Assignment submission artifacts ───────────────
+hw1_bpe_and_lm_submission/
+make_submission.sh
+
+# ── Lock files (optional: include if you want reproducible envs) ──
+# uv.lock  ← uncomment to also ignore
